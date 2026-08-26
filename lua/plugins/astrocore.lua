@@ -1,5 +1,3 @@
-if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
-
 -- AstroCore provides a central place to modify mappings, vim options, autocommands, and more!
 -- Configuration documentation can be found with `:h astrocore`
 -- NOTE: We highly recommend setting up the Lua Language Server (`:LspInstall lua_ls`)
@@ -42,9 +40,20 @@ return {
       opt = { -- vim.opt.<key>
         relativenumber = true, -- sets vim.opt.relativenumber
         number = true, -- sets vim.opt.number
-        spell = false, -- sets vim.opt.spell
+        spell = true, -- sets vim.opt.spell
         signcolumn = "yes", -- sets vim.opt.signcolumn to yes
         wrap = false, -- sets vim.opt.wrap
+
+        spelllang = "en,ru",
+        encoding = "utf-8",
+        keymap = "russian-jcukenwin",
+        iminsert = 0,
+        imsearch = 0,
+
+        -- Neovide config
+        guifont = "JetBrainsMono_NF:h10",
+        background = "dark"
+
       },
       g = { -- vim.g.<key>
         -- configure global vim variables (vim.g)
